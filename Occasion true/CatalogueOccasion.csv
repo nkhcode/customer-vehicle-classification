@@ -1,0 +1,23 @@
+marque;nom;puissance;longueur;nbPlaces;nbPortes;couleur;occasion;prix
+Volvo;S80 T6;272;très longue;5;5;gris;true;35350
+Volkswagen;Touran 2.0 FSI;150;longue;7;5;gris;true;19138
+Volkswagen;Polo 1.2 6V;55;courte;5;3;blanc;true;8540
+Volkswagen;New Beatle 1.8;110;moyenne;5;5;blanc;true;18641
+Volkswagen;Golf 2.0 FSI;150;moyenne;5;5;rouge;true;16029
+Saab;9.3 1.8T;150;longue;5;5;blanc;true;27020
+Renault;Vel Satis 3.5 V6;245;très longue;5;5;gris;true;34440
+Renault;Megane 2.0 16V;135;moyenne;5;5;gris;true;15644
+Renault;Laguna 2.0T;170;longue;5;5;rouge;true;19110
+Renault;Espace 2.0T;165;longue;7;5;gris;true;21245
+Peugeot;1007 1.4;75;courte;5;5;rouge;true;9625
+Mini;Copper 1.6 16V;115;courte;5;5;gris;true;12740
+Mercedes;S500;306;très longue;5;5;noir;true;70910
+Mercedes;A200;136;moyenne;5;5;blanc;true;18130
+Lancia;Ypsilon 1.4 16V;90;courte;5;3;bleu;true;9450
+Jaguar;X-Type 2.5 V6;197;longue;5;5;blanc;true;25970
+Ford;Mondeo 1.8;125;longue;5;5;blanc;true;16730
+Fiat;Croma 2.2;147;longue;5;5;blanc;true;17346
+BMW;M5;507;très longue;5;5;bleu;true;66360
+BMW;120i;150;moyenne;5;5;rouge;true;25060
+Audi;A3 2.0 FSI;150;moyenne;5;5;noir;true;19950
+Audi;A2 1.4;75;courte;5;5;noir;true;12817

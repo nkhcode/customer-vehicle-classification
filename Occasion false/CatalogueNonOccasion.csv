@@ -1,0 +1,33 @@
+marque;nom;puissance;longueur;nbPlaces;nbPortes;occasion;prix
+Volvo;S80 T6;272;très longue;5;5;false;50500
+Volkswagen;Touran 2.0 FSI;150;longue;7;5;false;27340
+Volkswagen;Polo 1.2 6V;55;courte;5;3;false;12200
+Volkswagen;New Beatle 1.8;110;moyenne;5;5;false;26630
+Volkswagen;Golf 2.0 FSI;150;moyenne;5;5;false;22900
+Skoda;Superb 2.8 V6;193;très longue;5;5;false;31790
+Seat;Toledo 1.6;102;longue;5;5;false;18880
+Saab;9.3 1.8T;150;longue;5;5;false;38600
+Renault;Vel Satis 3.5 V6;245;très longue;5;5;false;49200
+Renault;Megane 2.0 16V;135;moyenne;5;5;false;22350
+Renault;Laguna 2.0T;170;longue;5;5;false;27300
+Renault;Espace 2.0T;165;longue;7;5;false;30350
+Peugeot;1007 1.4;75;courte;5;5;false;13750
+Nissan;Primera 1.6;109;longue;5;5;false;18650
+Nissan;Maxima 3.0 V6;200;très longue;5;5;false;30000
+Nissan;Almera 1.8;115;moyenne;5;5;false;16450
+Mini;Copper 1.6 16V;115;courte;5;5;false;18200
+Mercedes;S500;306;très longue;5;5;false;101300
+Mercedes;A200;136;moyenne;5;5;false;25900
+Lancia;Ypsilon 1.4 16V;90;courte;5;3;false;13500
+Kia;Picanto 1.1;65;courte;5;5;false;8990
+Jaguar;X-Type 2.5 V6;197;longue;5;5;false;37100
+Hyundaï;Matrix 1.6;103;longue;7;5;false;15960
+Honda;FR-V 1.7;125;longue;7;5;false;19550
+Ford;Mondeo 1.8;125;longue;5;5;false;23900
+Fiat;Croma 2.2;147;longue;5;5;false;24780
+Daihatsu;Cuore 1.0;58;courte;5;3;false;8850
+Dacia;Logan 1.6 MPI;90;moyenne;5;5;false;7500
+BMW;M5;507;très longue;5;5;false;94800
+BMW;120i;150;moyenne;5;5;false;35800
+Audi;A3 2.0 FSI;150;moyenne;5;5;false;28500
+Audi;A2 1.4;75;courte;5;5;false;18310
